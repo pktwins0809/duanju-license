@@ -1,6 +1,6 @@
 {
-  "version": "2.4.1",
-  "changelog": "修复：后期 BGM 时长过短时 env() 越界崩溃；修复 daily_episode 一键出片弹窗偶发误报 no shot count。",
+  "version": "2.4.2",
+  "changelog": "字幕引擎重构：以权威台词为准（不漏句不重复）；修复 ASR 漏句时字幕时间轴塌缩；修复 BGM env() 越界崩溃、daily_episode 弹窗误报。",
   "url": "https://raw.githubusercontent.com/pktwins0809/duanju-license/main/duanju-gongfang_update.zip",
   "released": "2026-12-31"
 }
