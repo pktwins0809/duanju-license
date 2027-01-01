@@ -1,6 +1,6 @@
 {
-  "version": "2.4.3",
-  "changelog": "修复豆包 Seedance 源视频自动烧录错误字幕导致的叠印：新增 subtitle_mask 字幕遮罩，对有台词镜画黑条抹掉豆包错字幕，再叠权威台词黑底正确字幕。",
+  "version": "2.4.4",
+  "changelog": "字幕叠印根治：撤销 v2.4.3 的黑条遮罩方案（黑条会盖画面），改为源头根治——出片前将分镜对白标签改为换行格式让豆包不再自动烧录字幕，build 端仅以权威台词烧透明描边正确字幕。修复柯主管服装/性别穿帮（服装锚点写进每个分段+女性盘发锚点+墨绿专属色）。",
   "url": "https://raw.githubusercontent.com/pktwins0809/duanju-license/main/duanju-gongfang_update.zip",
-  "released": "2026-12-31"
+  "released": "2027-01-01"
 }
